@@ -3,7 +3,7 @@
 I built this project to practice the full machine learning workflow on a real-world style problem: predicting whether a student is likely to be depressed, based on things like age, CGPA, health condition, living situation and relationship status.
 
 ## Dataset
-Student Depression Detection Dataset from Kaggle (4,464 students, 12 features). No missing values or duplicates. The data file is not in this repo, so please download it from Kaggle: <add your dataset link here>
+Student Depression Detection Dataset from Kaggle (4,464 students, 12 features). No missing values or duplicates. The data file is not in this repo, so please download it from Kaggle: <https://www.kaggle.com/datasets/mkhoirulmustaqim/student-depression-detection-dataset>
 
 ## What I did
 - Explored the data and checked how each feature relates to depression
